@@ -1,0 +1,3 @@
+[submodule "pcb"]
+	path = pcb
+	url = https://github.com/SolderedElectronics/CONNECT-programmer-hardware-design
